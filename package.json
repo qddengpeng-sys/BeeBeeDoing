@@ -1,0 +1,20 @@
+{
+  "name": "beebeedoing",
+  "productName": "BeeBeeDoing",
+  "version": "0.5.3",
+  "description": "面向设计师的 AI 工作台 · An AI desktop workspace for design projects",
+  "main": "src/main.cjs",
+  "private": true,
+  "license": "MIT",
+  "author": "青岛得悟品牌设计有限公司",
+  "repository": "github:qddengpeng-sys/BeeBeeDoing",
+  "bugs": "https://github.com/qddengpeng-sys/BeeBeeDoing/issues",
+  "homepage": "https://www.do-designer.cn/",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "start": "electron .",
+    "demo": "node examples/brief.cjs",
+    "test": "node --test --test-concurrency=1"
+  },
+  "devDependencies": { "electron": "45.4.1" }
+}

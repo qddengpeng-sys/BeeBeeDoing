@@ -1,0 +1,51 @@
+.ex-page{max-width:2160px;min-width:0}
+.ex-page .ex-head,.ex-page .ex-tabs,.ex-controls,.ex-chips,.ex-footer,.ex-page .ex-search{display:flex;align-items:center;min-width:0}
+.ex-page .ex-head{border-bottom:1px solid var(--line);gap:10px;padding-bottom:14px;flex-wrap:wrap}
+.ex-tabs{gap:26px}
+.ex-tabs button{position:relative;font-size:16px;gap:8px;padding:8px 0;color:#73746e;font-weight:520}
+.ex-tabs button[aria-pressed=true]{color:var(--ink);font-weight:650}
+.ex-tabs button[aria-pressed=true]::after{content:"";position:absolute;bottom:-15px;height:3px;left:0;right:0;border-radius:3px;background:var(--brand)}
+.ex-tabs button:hover,.ex-chips button:hover{color:#171814}
+.ex-tabs small,.ex-block small{font-weight:500;font-size:12px;color:#686a63;font-variant-numeric:tabular-nums}
+.ex-controls{gap:10px;margin:22px 0 11px}
+.ex-controls .ex-search{position:relative;max-width:570px;flex:1;color:#71726c}
+.ex-search svg{position:absolute;left:13px;pointer-events:none}
+.ex-page .ex-search input[type=search]{padding-left:38px;font-size:14px;height:38px}
+.ex-page .ex-controls select{width:auto;height:38px;min-width:108px;font-size:13px;padding:0 11px;color:#44453e}
+.ex-chips{gap:4px;flex-wrap:wrap;margin:14px 0 4px}
+.ex-chips button{padding:8px 12px;border-radius:8px;font-size:13px;color:#595b54}
+.ex-chips button:hover{background:#f7f7f5}
+.ex-chips button[aria-pressed=true]{color:#292b25;background:#efefec;font-weight:620}
+.ex-block{margin-top:27px}
+.ex-block h2{display:flex;align-items:center;gap:9px;font-size:16px;letter-spacing:0;margin-bottom:12px}
+.ex-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:14px}
+.ex-card{border-radius:14px;border:1px solid var(--line);min-width:0;overflow:hidden;background:white;display:flex;flex-direction:column;transition:border-color .14s,box-shadow .14s}
+.ex-card:hover,.ex-card:focus-within{border-color:#dad9d4;box-shadow:0 3px 12px #28230e08}
+.ex-card.is-off{background:var(--soft)}
+.ex-card.is-off .ex-icon{filter:grayscale(1)}
+.ex-card.is-off .ex-title{color:#777973}
+.ex-card .ex-show{display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;padding:16px 16px 6px;gap:9px;min-width:0;text-align:left;width:100%;flex:1;align-content:flex-start}
+.ex-card .ex-show:focus-visible{outline-offset:-3px;border-radius:12px}
+.ex-icon{width:32px;height:32px;display:grid;place-items:center;border-radius:10px;background:#f0f0ec;color:#4f514b;flex-shrink:0}
+.ex-palette-0,.ex-palette-expert{color:#67450b;background:#ffe9aa}
+.ex-palette-1{color:#6b4392;background:#f0e9fa}
+.ex-palette-2,.ex-palette-connector{color:#305da4;background:#e5eeff}
+.ex-palette-3{color:#3e7359;background:#e2f3eb}
+.ex-palette-4{color:#486666;background:#deeff1}
+.ex-palette-5{color:#9d4832;background:#fce9e4}
+.ex-card .ex-title{flex:1;font-size:14px;line-height:1.4;font-weight:610}
+.ex-card .ex-description{font-weight:400;color:#686a64;white-space:normal;font-size:13px;line-height:1.58;flex-basis:100%;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;min-height:3.16em}
+.ex-footer{padding:1px 10px 9px 16px;gap:3px;font-size:12px;font-weight:450;color:#6d6f68}
+.ex-card .minor{font-size:12px;color:#595b54}
+.ex-card .ex-star-btn{height:28px;width:28px;border-radius:7px}
+.ex-card .ex-star-btn.on,.ex-card .ex-star{color:#7e5503}
+.ex-card .ex-star-btn.on{background:var(--brand-soft)}
+.ex-card .ex-star svg{fill:var(--brand)}
+.ex-card .ex-star-btn svg,.ex-card .ex-star svg{transform:rotate(32deg)}
+.ex-page .ex-caption{margin-top:20px;font-size:12px;color:#71736d}
+.ex-page .ex-load{display:flex;margin:20px auto 0}
+.ex-form textarea,.ex-form input{line-height:1.7;font-size:14px;color:var(--ink)}
+.ex-form .tiny{line-height:1.7}
+.ex-form .foot{margin-top:0}
+@container(max-width:920px){.ex-tabs{gap:18px}.ex-grid{gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}.ex-page .ex-head{gap:6px}.ex-tabs button{font-size:15px;gap:6px}.ex-page .ex-head .btn{padding:0 9px}.ex-chips button{padding:7px 9px}}
+@container(min-width:1480px){.ex-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}.ex-card .ex-title{font-size:15px}}

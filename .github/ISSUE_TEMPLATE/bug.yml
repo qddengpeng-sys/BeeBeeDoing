@@ -1,0 +1,34 @@
+name: "报告故障 · Report a bug"
+description: "某一步没有按预期运行？告诉我们怎样重现。 Help us reproduce an unexpected result."
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这里的内容会公开。请用虚构样例，隐去客户资料、账号、密钥和本机路径。安全问题请[私下报告](https://github.com/qddengpeng-sys/BeeBeeDoing/blob/main/SECURITY.md)。
+
+        Posts are public. Use sample data and omit client details, accounts, keys and local paths. [Report security issues privately](https://github.com/qddengpeng-sys/BeeBeeDoing/blob/main/SECURITY.md).
+  - type: input
+    id: setup
+    attributes:
+      label: "系统、工作台版本和渠道 / OS, version and channel"
+      placeholder: "macOS · 0.5.3 · WorkBuddy"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "怎样重现？ / Steps to reproduce"
+      placeholder: |
+        1. 新建一个项目。 / Create a project.
+        2. 添加测试图。 / Attach a sample image.
+        3. …
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: "预期与实际结果 / Expected and actual results"
+      description: "有报错时可附脱敏后的原文。 Include redacted error text if available."
+    validations:
+      required: true

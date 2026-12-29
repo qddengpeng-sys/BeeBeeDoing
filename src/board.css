@@ -1,0 +1,26 @@
+.bd-wrap{height:100%;min-height:400px;display:flex;flex-direction:column;overflow:hidden}
+.bd-toolbar,.bd-footer{display:flex;align-items:center;gap:8px;flex-wrap:wrap;flex:none}
+.bd-toolbar{padding:12px 20px;border-bottom:1px solid #e8e8e6}
+.bd-toolbar select{max-width:205px;width:auto;min-width:130px;font-size:13px;text-overflow:ellipsis;padding:7px 11px}
+.bd-stage{min-height:0;flex:1;position:relative;background:#fcfcfa;overflow:hidden}
+.bd-stage canvas{position:absolute;inset:0;width:100%;height:100%;outline:none;touch-action:none;cursor:grab;background-image:radial-gradient(#d8d8d4 .8px,transparent .95px);background-size:20px 20px}
+.bd-stage.bd-over::after{pointer-events:none;content:"释放图片以导入";position:absolute;inset:8px;background:#fff6d9de;border:2px dashed #ebb92a;border-radius:12px;display:grid;place-items:center;color:#684914;font-weight:620}
+.bd-empty{pointer-events:none;display:flex;gap:6px;align-items:center;flex-direction:column;position:absolute;inset:0;justify-content:center;color:#72726c;font-size:13px;text-align:center}
+.bd-empty>svg{width:47px;height:47px;padding:11px;background:#ffedb4;border-radius:14px;color:#774f0b;margin-bottom:6px}
+.bd-empty strong{color:#2b2b27;font-size:20px;font-weight:620}
+.bd-small{font-size:11px;color:#898983;letter-spacing:.3px}
+.bd-wrap [hidden]{display:none!important}
+.bd-tools,.bd-ops{position:absolute;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:3px;background:#fff;border:1px solid #e4e4e1;box-shadow:0 3px 15px #1817100b;padding:4px 5px;border-radius:13px}
+.bd-tools{bottom:18px}
+.bd-tools i{width:1px;height:19px;margin-inline:3px;background:#ecece8}
+.bd-tools [data-bd=reset]{width:53px;font-size:12px;font-variant-numeric:tabular-nums}
+.bd-tools :is([data-bd=plus],[data-bd=minus]){font-size:17px;line-height:20px;padding:5px 8px}
+.bd-ops{top:16px}
+.bd-ops button{gap:5px}
+.bd-ops [data-bd=remove]{color:#be4636}
+.bd-footer{color:#72726e;font-size:12px;padding:9px 20px;border-top:1px solid #ecece8}
+.bd-footer>span:first-child{max-width:55%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bd-dialog input[type=color]{height:38px;width:60px;border:1px solid #e8e8e6;border-radius:8px;background:white;cursor:pointer}
+.bd-dialog .row input[type=number]{max-width:130px}
+.bd-dialog textarea{resize:vertical;min-height:75px}
+.bd-dialog .foot{margin-top:0}

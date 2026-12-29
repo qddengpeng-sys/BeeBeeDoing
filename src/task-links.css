@@ -1,0 +1,34 @@
+.session-row .task-memo{display:block;color:#81601b;font-size:12px;line-height:1.6;margin:2px 0}
+.session-row .task-memo svg{margin-right:2px}
+.session-actions .act-tasks,.threadbar .act-tasks,.workline .task-chats{white-space:nowrap;gap:5px;flex-shrink:0}
+.workline .task-chats{font-size:12px}
+.pl-tr .iconbtn[data-pl=taskChats]{opacity:1;color:#686964}
+.link-owner{font-size:13px;color:#575952;line-height:1.6;margin:0 0 13px;max-height:5em;overflow:auto;overflow-wrap:anywhere}
+#linkQuery{width:100%}
+#linkRows{max-height:min(49vh,450px);overflow:auto;margin:10px 0;scrollbar-gutter:stable}
+#linkRows h3{font-size:13px;font-weight:600;padding:9px 8px}
+#linkRows h3 small{font-size:12px;color:#696b64;margin-left:4px}
+.link-choice{display:flex;align-items:center;gap:12px;padding:0 4px;border-bottom:1px solid #f0f0ed}
+.link-choice .pick{flex:1;min-width:0;font-size:14px;padding:10px 8px}
+.link-choice .pick .cut{display:block}
+.link-choice .minor{flex-shrink:0;margin-right:2px;color:#656660}
+.link-choice button[data-add-task],.link-choice button[data-add-chat]{color:#715200;background:#fff5d6}
+.link-choice button[data-add-task]:hover,.link-choice button[data-add-chat]:hover{background:#ffe99a}
+.link-choice button[data-drop-task]:hover,.link-choice button[data-drop-chat]:hover{background:#fdf1eb;color:#9f392d}
+.link-tip{font-size:13px;color:#646660;padding:8px}
+#linkRows button:focus-visible,.task-chats:focus-visible,.act-tasks:focus-visible{outline:2px solid #d59600;outline-offset:-2px}
+@container(max-width:830px){
+ .session-row time{display:none}
+ .session-actions .minor{font-size:12px;padding:6px}
+}
+@container(max-width:610px){
+ .session-row{flex-wrap:wrap;gap:0;padding:4px 0 7px}
+ .session-row .session-open{flex-basis:100%;padding-block:8px}
+ .session-actions{margin-left:auto}
+}
+
+#left .bin-nav{flex:none;border-top:1px solid var(--line);padding-top:6px;margin-top:5px}
+#left .bin-nav+.me{margin-top:2px}
+#shell.fold #left .bin-nav{margin-top:auto}
+#left .bin-nav .tiny{text-align:right;font-variant-numeric:tabular-nums}
+#left .side-nav:not(.bin-nav){min-height:0;overflow-y:auto}

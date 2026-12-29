@@ -1,0 +1,77 @@
+/* Retain the warm white workspace and group image actions with the send area. */
+#codexModel small{color:#77766e;font-size:11px;font-weight:450;flex:none}
+#codexModel{background:white;min-width:0;flex-shrink:1;border-color:#deded9}
+#codexModel:hover{border-color:#dcb24c;background:#fffaf0}
+#codexModel svg{flex:none}
+.draw-toolbar,.image-suggest{display:flex;align-items:center;flex:none;gap:3px}
+.draw-toolbar{margin-left:auto}
+.draw-toolbar button,.image-suggest .minor{display:inline-flex;gap:5px;border-radius:7px;color:#555650;font-size:13px;height:32px;padding:0 8px;white-space:nowrap}
+.draw-toolbar button:hover,.image-suggest .minor:hover{background:#f5f5f2;color:#252624}
+.draw-toolbar button[aria-pressed=true],.image-suggest .minor:first-child{color:#644608;background:#fff3cb}
+.draw-toolbar button:focus-visible,.image-suggest button:focus-visible,.composer-actions button:focus-visible{outline:2px solid #cc8c00;outline-offset:2px}
+.draw-toolbar+.composer-actions{margin-left:4px}
+.draw-toolbar+.composer-actions::before{content:"";height:16px;width:1px;background:#deded9;margin-right:3px}
+.image-suggest{margin-top:8px;flex-wrap:wrap}
+.image-suggest .minor{font-size:12px;padding:0 11px;border:1px solid #e8e7e3}
+.image-suggest .minor:first-child{border-color:#f2dfaa}
+.draw-notice:not([hidden]){display:flex;align-items:center;gap:5px;color:#87611c;font-size:12px;min-height:24px;margin:0 0 6px;padding:4px 5px;line-height:1.5;text-align:left}
+.draw-notice::before{content:"";display:block;flex:none;width:5px;height:5px;border-radius:50%;background:#e7a900}
+#send.draw-active{width:auto;min-width:64px;border-radius:18px;padding:0 12px;gap:4px;font-weight:580;font-size:13px}
+.composefoot .mode{max-width:80px}
+.composefoot .attach{max-width:118px}
+@container(max-width:760px){
+ .draw-toolbar{order:3;margin-left:0}
+ .composefoot::after{content:"";flex-basis:100%;order:2;height:0}
+ .composer-actions,.draw-toolbar+.composer-actions{order:4;margin-left:auto;width:auto;flex:none}
+ .draw-toolbar+.composer-actions::before{display:none}
+ .composefoot .attach{max-width:170px}
+}
+@container(max-width:520px){
+ #codexModel small{display:none}
+ .draw-toolbar button{font-size:12px;padding:0 5px}
+ .composer-actions #reference span{display:none}
+ .composefoot .attach{max-width:110px}
+ .composefoot .mode{max-width:76px}
+ .draw-toolbar+.composer-actions{margin-left:auto}
+}
+@container(max-width:395px){
+ .composefoot,.composer-actions{gap:2px}
+ .draw-toolbar button{padding:0 4px}
+ .draw-toolbar #imageCanvas svg{display:none}
+ .composefoot .attach{flex-basis:90px;max-width:125px}
+ .composer-actions .iconbtn,.composer-actions #reference{width:29px;padding:0}
+ #send.draw-active{min-width:52px;padding:0 7px}
+ #send.draw-active svg{display:none}
+}
+#thread{container-type:inline-size}
+#thread .threadbar{flex-wrap:wrap;gap:4px;row-gap:2px}
+#thread .threadbar .minor.cut{min-width:38px;max-width:21%;overflow:hidden}
+#thread .threadbar .muted{font-size:12px}
+.draw-toolbar button{font-weight:510;color:#42453e}
+@container(max-width:660px){
+ #thread .threadbar .muted{display:none}
+ #thread .threadbar .minor.cut{max-width:35%}
+ #thread .threadbar{padding-block:5px}
+ #thread .threadbar .minor{padding:5px;font-size:12px}
+ #thread .threadbar .iconbtn{width:28px;height:28px;flex:none}
+ #thread .threadbar .spacer{min-width:0}
+ #thread .threadbar .act-tasks{margin-left:auto}
+}
+#shell:not(.fold) #left .brandbar{justify-content:flex-start;padding-left:14px}
+#openAgentCanvas{white-space:nowrap;color:#694609;background:#fff4d6;gap:5px}
+#openAgentCanvas:hover{background:#ffe8a5}
+#linkQuery{width:100%;margin:10px 0}
+#linkChoices{max-height:43vh;overflow:auto}
+#linkChoices .tiny{display:block}
+#sessionTabs #removedTasks{margin-left:auto}
+.draw-toolbar button[hidden]{display:none}
+.draw-notice button{background:#fff3cb;border-radius:7px;font-size:12px;padding:2px 8px}
+#send.draw-active{white-space:nowrap}
+
+.draw-notice:not([hidden]),.image-suggest{flex-wrap:wrap}
+.draw-notice .minor{display:block;max-width:min(100%,320px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+.image-suggest .draw-group{display:inline-flex;gap:3px;align-items:center}
+.image-suggest .draw-group+.draw-group{margin-inline-start:6px}
+.image-suggest .draw-group+.draw-group .minor:first-child{background:transparent;border-color:#e8e7e3;color:#555650}
+.image-suggest .draw-group .minor:hover,.image-suggest .draw-group+.draw-group .minor:hover{background:#fff3cb;border-color:#efda9e;color:#644608}

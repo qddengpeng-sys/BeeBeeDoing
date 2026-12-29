@@ -1,0 +1,47 @@
+.frame{max-width:1820px}.frame.settingsbox{max-width:960px}.dash{max-width:2240px;gap:clamp(22px,2.1cqw,42px);grid-template-columns:minmax(0,1fr) clamp(278px,24cqw,456px);padding:clamp(23px,2.05cqw,42px) clamp(22px,2.5cqw,52px) 42px}
+.mainlane,.rail,.workline,.gojob{min-width:0}
+.rail{display:flex;flex-direction:column;gap:18px}
+.rail .rightpanel{padding:20px 21px;border:1px solid #e6e6e3;background:#fff;border-radius:16px}
+.rail h3{font-size:15.5px}.rail .row{gap:6px}
+.rail .mini-grid{gap:4px}.mini-grid button{font-size:14px}.rail .mini-note{padding-bottom:0}
+.financeRow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
+.financeRow b{display:block;font-variant-numeric:tabular-nums;font-size:clamp(15px,1.1cqw,21px);margin-top:2px;overflow-wrap:anywhere}
+.ledgerline{padding:11px 0;border-bottom:1px solid var(--line)}
+.railtools{display:flex;align-items:center;justify-content:space-around;gap:8px}
+.advice{display:block;text-align:left;white-space:normal;line-height:1.76;color:#52544c;margin-top:8px;font-size:14px;word-break:break-word}.advice:hover{color:#835500}
+.cats{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:6px 0 14px}
+.cats button{border-radius:7px;padding:7px 12px;font-size:13.5px}
+.cats button[aria-pressed=true]{background:#fff2c9;color:#573c00;font-weight:600}
+.current .section-title{margin-bottom:7px}.current h2{font-size:18px}
+.workline{display:flex;align-items:center;padding:14px 3px;gap:4px;border-bottom:1px solid #eeeeec}
+.workline:hover{background:#fbfbfa}
+.workline .gojob{flex:1;gap:16px;text-align:left;justify-content:flex-start;padding:0 3px}
+.jobpic{display:grid;place-items:center;flex:none;width:72px;height:58px;border-radius:10px;background:#fff3d4;color:#806135;overflow:hidden}
+.jobpic img{width:100%;height:100%;object-fit:cover}
+.art1{background:#e2ebe0;color:#526650}.art2{background:#e3ecf2;color:#44637e}.art3{background:#f8e8dc;color:#835642}.art4{background:#ebe8f5;color:#655978}.art5{background:#f6f1e4;color:#846327}
+.jobtitle{display:block;line-height:1.5;font-size:16.5px;letter-spacing:.05px;font-weight:590}
+.metadata{display:flex;align-items:center;gap:12px;color:#70726c;font-size:12.5px;margin-top:6px}.metadata .over{color:#ba4f2a}
+.statusP{font-weight:500;color:#635c47;background:#f6f5f1;border-radius:5px;padding:2px 7px}
+.workline .pin:not(.voted){opacity:0}.workline:hover .pin,.workline .pin:focus{opacity:1}
+.rc-label{color:var(--sub);margin:16px 13px 4px;font-size:12px;font-weight:550}
+.voted{color:#ab7300;background:#fff3ce}.actions .dislike svg{transform:rotate(180deg)}
+.actions.row{gap:2px;margin:7px 0 0;color:#747670}.actions .iconbtn{width:30px;height:30px}.actions .btn{font-size:12px;margin-left:6px}.actions .minor{margin-left:8px}
+#thread .msginside,#thread .chatbottom{width:min(980px,90%)}#thread .messages{overflow-x:hidden;scrollbar-gutter:stable}
+#thread .bubbletext{font-size:16px;line-height:1.82;letter-spacing:.06px;color:#20221f;font-weight:500}
+#thread .bot .bubbletext{white-space:normal}#thread .person .bubbletext{line-height:1.65;white-space:pre-wrap}
+#thread .bubbletext.err{color:#ae4333}
+.bubbletext h3{margin:13px 0 4px;font-size:18px;font-weight:650}.bubbletext strong{font-weight:660}
+.bubbletext .bullet{padding-left:20px;position:relative}.bubbletext .bullet:before{content:'•';position:absolute;left:4px}
+.bubbletext a{color:#265bb9}.bubbletext pre{white-space:pre-wrap;border-radius:12px;background:#f5f5f4;padding:15px}
+.bubbletext code{white-space:pre-wrap;background:#f3f3f0;border-radius:5px;padding:2px 4px}
+.bubbletext pre,.bubbletext code{font:14px/1.65 ui-monospace,monospace}.bubbletext hr{border:0;border-bottom:1px solid #e7e7e4}
+.bubble>.tiny{font-size:12px;color:#696c64}.bubble{margin-bottom:27px}
+.threadbar{overflow-x:auto}.threadbar .minor{flex:none}.compose #query{font-size:16px}.chatbottom #scopeBtn{font-size:12px}
+.traffic button{height:30px;width:30px}.recentlist .cut{min-width:0}
+@container(min-width:1430px){.dash .hero-copy{height:156px;padding:10px 22px 0}.dash .hero-copy h1{font-size:32px}.dash .hero>img{width:300px;top:11px;right:42px;max-height:140px;object-fit:contain}.dash .hero{padding:0 22px 20px}.dash .compose{padding:19px 20px 16px}.dash .compose textarea{min-height:85px!important}.rail{gap:23px}.rail .rightpanel{padding:23px 26px}.rail .mini-grid button{font-size:15px;height:38px}.jobpic{width:87px;height:67px}.workline{padding:17px 6px}.jobtitle{font-size:18px}.metadata{font-size:13.5px;gap:16px}.cats button{font-size:14.5px}.current{margin-top:32px}.rail h3{font-size:17px}.advice{font-size:15px}.rail .mini-grid{gap:6px}}
+@container(max-width:1020px){.dash{gap:16px;padding:18px;grid-template-columns:minmax(0,1fr) 258px}.rail .rightpanel{padding:15px}.rail .mini-grid{gap:2px}.financeRow{gap:3px}.financeRow b{font-size:14px}.cats{gap:2px}.cats button{font-size:12px;padding:6px 8px}.metadata{gap:6px;font-size:12px}.metadata>span:last-child{display:none}.gojob .jobpic{width:54px;height:48px}.workline .gojob{gap:10px}.jobtitle{font-size:15px}.workline .pin{display:none}.composefoot{gap:4px;flex-wrap:wrap}.dash .compose .attach{max-width:28%}.hero-copy{height:116px}.threadbar{gap:3px}}
+@media(max-height:760px){.chatintro{margin:4vh auto 0}.rail{gap:12px}.hero-copy{height:108px}}
+
+
+.metadata,.advice,.chatbottom .tiny,.bubble>.tiny,.rightPreview,.status-note{font-weight:500}.msginside .actions button{color:#676a61}.msginside .actions .voted{color:#8d6000}.bubble.person .bubbletext{background:#f4f4f3}.rightPreview{font-size:15px}.v-open #thread .msginside,.v-open #thread .chatbottom{width:89%}.msginside a{word-break:break-all}
+

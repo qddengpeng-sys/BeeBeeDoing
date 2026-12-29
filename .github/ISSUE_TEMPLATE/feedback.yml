@@ -1,0 +1,35 @@
+name: "使用体验 · Share your experience"
+description: "分享一次设计任务里顺手或卡住的地方。 Share one thing that helped or slowed you down."
+title: "[Feedback] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        只写一两句也可以。这里是公开页面，请勿上传客户原稿、完整聊天记录或任何凭据。
+
+        A sentence or two is enough. Please keep client files, full chats and credentials off this public page.
+  - type: dropdown
+    id: workflow
+    attributes:
+      label: "你试了哪项工作？ / What did you try?"
+      options:
+        - "整理需求与参考图 / Organizing briefs and references"
+        - "AI 对话 / AI chat"
+        - "制作网页 / Building a webpage"
+        - "输出文档或演示稿 / Creating documents or slides"
+        - "查找交付文件 / Finding a deliverable"
+        - "安装或首次使用 / Setup or first use"
+        - "其他 / Other"
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: "哪一步最有帮助或最费力？ / What helped or got in the way?"
+      placeholder: "能从原对话找到 HTML，但我分不清哪个是定稿。 / I found the HTML in chat but couldn't tell which version was final."
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: "系统与版本（可选） / OS and version (optional)"

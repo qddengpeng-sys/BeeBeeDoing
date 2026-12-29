@@ -1,0 +1,24 @@
+.trace-panel{margin:8px 0 12px;padding:0;max-width:675px;color:#5d625e;font-size:13px;text-align:left}
+.trace-panel summary{cursor:pointer;display:inline-flex;align-items:center;gap:7px;padding:6px 9px;border-radius:7px;background:#f6f6f4;font-weight:500}
+.trace-panel summary::-webkit-details-marker{display:none}
+.trace-panel summary:before,.trace-panel li:before{content:"";width:7px;height:7px;flex-shrink:0;background:#348670;border-radius:50%}
+.trace-panel summary:after{content:"⌄";display:inline-block;margin-left:5px;color:#797976}
+.trace-panel[open] summary:after{transform:rotate(180deg)}
+.trace-panel summary[data-state=running]:before,.trace-panel li[data-state=running]:before{background:#edac05;box-shadow:0 0 0 3px #fff1c8}
+.trace-panel summary[data-state=error]:before,.trace-panel li[data-state=error]:before{background:#c5533f}
+.trace-panel ol{margin:8px 0 8px 12px;list-style:none;border-left:1px solid #e4e6df;padding:0 0 0 14px}
+.trace-panel li{display:flex;align-items:baseline;gap:9px;padding:4px 0;line-height:1.6}
+.trace-panel time{font-variant-numeric:tabular-nums;color:#75776e;font-size:11px;white-space:nowrap}
+.trace-panel li span{overflow-wrap:anywhere;white-space:pre-wrap;color:#72766f}
+.trace-panel li b{font-weight:500;color:#383b37;min-width:max-content}
+.bubbletext .code-caption{font:12px system-ui;color:#686a65;background:#f1f2ef;padding:6px 10px;display:flex;align-items:center;justify-content:space-between;border-radius:10px 10px 0 0;margin:12px 0 0}
+.bubbletext .code-caption+pre{margin-top:0;border-radius:0 0 10px 10px;white-space:pre;overflow:auto}
+.bubbletext blockquote{margin:8px 0;padding:3px 12px;border-left:3px solid #e8b43e;color:#5f625b}
+.bubbletext .reply-grid{max-width:100%;overflow:auto}
+.bubbletext .reply-grid td,.bubbletext .reply-grid th{text-align:left;border:1px solid #e7e8e4;padding:6px 10px}
+.bubbletext .reply-grid th{background:#f7f8f6}
+.bubbletext .reply-grid table{border-collapse:collapse;font-size:14px;margin:10px 0;min-width:45%}
+.chatbottom .tiny .about-run{margin-left:6px}
+@media(max-width:1030px){.threadbar{overflow:auto;flex-wrap:nowrap}.threadbar .minor{white-space:nowrap}}
+
+.trace-panel summary[data-state=partial]:before,.trace-panel li[data-state=stopped]:before{background:#c58b1f}

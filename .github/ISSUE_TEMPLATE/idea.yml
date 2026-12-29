@@ -1,0 +1,27 @@
+name: "功能建议 · Suggest a feature"
+description: "哪一步可以更省事？ Tell us which part of your workflow could be easier."
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        公开讨论，请用虚构项目举例。 This is public. Please use a fictional project.
+  - type: textarea
+    id: task
+    attributes:
+      label: "现在怎样做？ / How do you do this today?"
+      placeholder: "我每次改稿都要逐条翻找旧版。 / I search past messages for each revision."
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: "希望怎么改？ / What would you change?"
+      placeholder: "把同一页面的两个版本并排预览。 / Show two page revisions side by side."
+    validations:
+      required: true
+  - type: input
+    id: impact
+    attributes:
+      label: "会节省什么工作？ / What would this save you?"
+      description: "可选。举一个经常遇到的场景。 Optional. Give one recurring example."
